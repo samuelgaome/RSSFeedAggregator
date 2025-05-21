@@ -1,0 +1,12 @@
+# Local dev artifacts
+.venv
+__pycache__
+AGENTS.md
+.DS_Store
+CLAUDE.md
+.claude
+.pytest_cache
+.eggs
+*.egg-info
+.idea
+.vscode

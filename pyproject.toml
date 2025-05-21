@@ -1,0 +1,11 @@
+[project]
+name = "rssfeedaggregator"
+version = "0.0.1"
+description = "Aggregate multiple RSS feeds with simple filters and export."
+authors = [{ name="Samuel Gao", email="cxijtag019@hotmail.com" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
