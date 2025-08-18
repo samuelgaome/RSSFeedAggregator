@@ -11,3 +11,11 @@ def dedupe_items(items: Iterable[FeedItem]) -> List[FeedItem]:
         seen.add(it.id)
         out.append(it)
     return out
+
+def head(items: Iterable[FeedItem], n: int) -> List[FeedItem]:
+    out: List[FeedItem] = []
+    for it in items:
+        out.append(it)
+        if len(out) >= n:
+            break
+    return out
